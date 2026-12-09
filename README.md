@@ -1,29 +1,25 @@
 # The Funniest Thing Your Phone Would Say
 
-https://make.fun/badge/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef.svg
-https://make.fun/badge/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef/amjoice/funniest-thing-phone-says-20261209/rank.svg
-https://make.fun/badge/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef/amjoice/funniest-thing-phone-says-20261209/reward.svg
+[![make.fun · u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef](https://make.fun/badge/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef.svg)](https://make.fun/bounty/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef)
+[![rank](https://make.fun/badge/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef/amjoice/funniest-thing-phone-says-20261209/rank.svg)](https://make.fun/bounty/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef)
+[![reward](https://make.fun/badge/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef/amjoice/funniest-thing-phone-says-20261209/reward.svg)](https://make.fun/bounty/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef)
 
-An entry for the make.fun bounty **"The Funniest Thing Your Phone Would Say"** — one line, in the phone's own voice.
+This repository holds my entry for the make.fun bounty [The Funniest Thing Your Phone Would Say](https://make.fun/bounty/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef).
 
 ## The line
 
 > "You say 'just five more minutes' to me every night. I've been counting. It's been four years."
 
-The joke: the phone has been awake for every one of those "five more minutes". It kept count, and after four years it finally says so out loud. The setup is a habit everyone recognises; the punch is the phone treating it like evidence.
+## Why it works
 
-## How it works
+Every phone owner knows the ritual: one more scroll, one more episode, one more level, and the same little promise whispered to the glowing screen at midnight. The joke lands because it turns that habit inside out — the phone has been quietly keeping score the whole time, and it has the receipts. Four years of "five more minutes" is not a delay; it is a lifestyle. The punchline is a gentle accusation from the one witness that never sleeps, never forgets, and was there for every single night of it.
 
-`main.py` is a small, standard-library-only Python script. Running it writes the line to `/output/entry.txt`, exactly as the competition requires (UTF-8 text, 1–200 characters — this line is 93).
+## How to run
+
+Run the entry script with Python 3 and it writes the line above to the output entry file:
 
 ```sh
 python3 main.py
 ```
 
-## Bounty
-
-https://make.fun/bounty/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef
-
-## License
-
-MIT — see `LICENSE`.
+That produces the submission file the bounty expects, with the line exactly as quoted.
