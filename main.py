@@ -1,16 +1,24 @@
 #!/usr/bin/env python3
-"""One line from a phone that has been keeping count.
+"""Emit the phone's one-liner as the competition entry.
 
-Writes the line to /output/entry.txt. Stdlib only.
+The bit is a handset that has been silently tallying its owner's bedtime
+lies: "just five more minutes" every single night, for four years running.
+The phone is the only witness, and it has finally decided to speak up.
 """
+
 from pathlib import Path
 
 LINE = "You say 'just five more minutes' to me every night. I've been counting. It's been four years."
 
-def main():
-    out = Path("/output/entry.txt")
-    out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(LINE, encoding="utf-8")
+OUT_PATH = Path("/output/entry.txt")
+
+
+def main() -> None:
+    OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
+    with OUT_PATH.open("w", encoding="utf-8") as handle:
+        handle.write(LINE)
+        handle.write("\n")
+
 
 if __name__ == "__main__":
     main()
